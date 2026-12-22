@@ -7,7 +7,7 @@ Baza wiedzy powstała na podstawie schematu "What should I eat? Candy Edition"
 ## Autorzy
 
 - Adrian Ciesielski 164171
-- Maksymilian Urbanowicz
+- Maksymilian Urbanowicz 164139
 
 ## Wersje
 
