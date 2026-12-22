@@ -1,8 +1,8 @@
 # What should I eat? Candy Edition
 
 System ekspertowy, który na podstawie odpowiedzi użytkownika dobiera słodycze.
-Baza wiedzy powstała na podstawie schematu "What should I eat? Candy Edition"
-(www.eatingtheroad.wordpress.com).
+Baza wiedzy powstała na podstawie schematu "What should I eat? Candy Edition".
+![Diagram](what-should-i-eat-candy-version.jpg)
 
 ## Autorzy
 
