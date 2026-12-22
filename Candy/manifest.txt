@@ -1,0 +1,3 @@
+Main-Class: CandyDemo
+Class-Path: ../CLIPSJNI/lib/CLIPSJNI.jar
+Enable-Native-Access: ALL-UNNAMED
